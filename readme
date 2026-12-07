@@ -1,0 +1,19 @@
+# Voice Analysis Research
+
+This repository accompanies research work on voice-based analysis and machine-learning methods.
+
+## Scope
+The project focuses on:
+- Audio preprocessing
+- Acoustic feature extraction
+- Machine-learning model development
+- Model evaluation and prediction
+
+## Data Privacy
+Participant audio recordings and personally identifiable information are not distributed in this repository.
+
+## Disclaimer
+This software is intended for research and educational purposes only. It is not a medical diagnostic tool.
+
+## Repository
+https://github.com/kumarsudhiricici-max/voice-analysis-research
