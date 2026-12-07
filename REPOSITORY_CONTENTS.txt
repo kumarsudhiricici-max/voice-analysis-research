@@ -1,0 +1,18 @@
+Included:
+- app.py
+- extract.py
+- requirements.txt
+- runtime.txt
+- README.md
+- CITATION.cff
+- .gitignore
+- docs/methodology.md
+- audio/.gitkeep
+
+Intentionally excluded:
+- Participant audio recordings
+- Derived feature CSV files
+- Serialized model and metric files (*.pkl, *.h5, etc.)
+- Python cache files and backup scripts
+
+This is a source-code companion package, not a complete pre-trained or independently validated application release.
